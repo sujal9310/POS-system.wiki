@@ -9,3 +9,6 @@ Pictures
 * vijay: ld31080n@pace.edu, Auditor, Developer and Tester
 * sujal: sp41024n@pace.edu, Content Manager, Developer and Tester
 * siddhant:sa26019n@pace.edu,
+
+# POS System Description
+
