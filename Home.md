@@ -4,11 +4,11 @@ Pictures
 
 # Team
 
-* ajinlye: hs20139n@pace.edu, Product Owner, Developer and Tester
-* sandesh: jh69482n@pace.edu, Scrum Master, Developer and Tester
-* vijay: ld31080n@pace.edu, Auditor, Developer and Tester
-* sujal: sp41024n@pace.edu, Content Manager, Developer and Tester
-* siddhant:sa26019n@pace.edu,
+* ajinlye: ad39638n@pace.edu, Team Leader, Coder
+* sandesh: sc31285n@pace.edu, Scrum Master
+* vijay: vp50395p@pace.edu, Presenter, Spokesperson
+* sujal: sp41024n@pace.edu, Quality analyst
+* siddhant: sa26019n@pace.edu, Record keeper
 
 # POS System Description
 
