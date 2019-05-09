@@ -31,8 +31,8 @@
 [Product backlog](https://docs.google.com/spreadsheets/d/1OhHC4oC1SRES2E-QskdD1gZ8i6ny40gj2JN9O94-6CA/edit?usp=sharing)
 
 # Architecture and & UI
-[Architecture](https://docs.google.com/document/d/12lt9XhC8JagQfXrbTpwSljikH616dg8nhHW4sHG10lc/edit?usp=sharing)
-[User Interface](https://docs.google.com/document/d/1yXnSZajydNx0IRCJVDhP7hh3qMP2IbpAU-eWkyHEOHQ/edit?usp=sharing)
+* [Architecture](https://docs.google.com/document/d/12lt9XhC8JagQfXrbTpwSljikH616dg8nhHW4sHG10lc/edit?usp=sharing)
+* [User Interface](https://docs.google.com/document/d/1yXnSZajydNx0IRCJVDhP7hh3qMP2IbpAU-eWkyHEOHQ/edit?usp=sharing)
 
 
 # Sprint 1/2/3/4
