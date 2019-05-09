@@ -1,6 +1,5 @@
 1. Welcome to the POS-system wiki!
 
-
 # Team
 
 * Ajinkya: ad39638n@pace.edu, Team Leader, Coder
@@ -8,6 +7,7 @@
 * Vijay: vp50395p@pace.edu, Presenter, Spokesperson
 * Sujal: sp41024n@pace.edu, Quality analyst
 * Siddhant: sa26019n@pace.edu, Record keeper
+
 
 # POS System Description
 
