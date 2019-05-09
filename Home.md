@@ -1,4 +1,4 @@
-![sd](https://www.google.com/search?q=image&rlz=1C5CHFA_enUS846US847&source=lnms&tbm=isch&sa=X&ved=0ahUKEwih69afv43iAhVhQt8KHT45CAsQ_AUIDigB&biw=1440&bih=789#imgrc=aT1lQMo5nzpYfM:)1. Welcome to the POS-system wiki!
+1. Welcome to the POS-system wiki!
 
 
 # Team
