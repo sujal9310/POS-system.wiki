@@ -26,6 +26,10 @@
 # Architecture
 [Architecture](https://docs.google.com/document/d/12lt9XhC8JagQfXrbTpwSljikH616dg8nhHW4sHG10lc/edit?usp=sharing)
 
+# Sprint 1/2/3/4
+[Sprint 1](https://docs.google.com/document/d/13yo6W_7JlfZ7Xi_VLzuAC5p5oMVGrILHgW4IT-rfcE0/edit?usp=sharing)
+[Sprint 2](https://docs.google.com/document/d/132VSvE-1votfZcPDsmGSUjmEYwHG5LysWUtaM5Jpzzw/edit?usp=sharing)
+
 # Code
 [Code](https://github.com/sujal9310/POS-system)
 
