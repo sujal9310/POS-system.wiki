@@ -4,11 +4,11 @@ Pictures
 
 # Team
 
-* ajinlye: ad39638n@pace.edu, Team Leader, Coder
-* sandesh: sc31285n@pace.edu, Scrum Master
-* vijay: vp50395p@pace.edu, Presenter, Spokesperson
-* sujal: sp41024n@pace.edu, Quality analyst
-* siddhant: sa26019n@pace.edu, Record keeper
+* Ajinlye: ad39638n@pace.edu, Team Leader, Coder
+* Sandesh: sc31285n@pace.edu, Scrum Master
+* Vijay: vp50395p@pace.edu, Presenter, Spokesperson
+* Sujal: sp41024n@pace.edu, Quality analyst
+* Siddhant: sa26019n@pace.edu, Record keeper
 
 # POS System Description
 
