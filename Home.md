@@ -1,6 +1,5 @@
 1. Welcome to the POS-system wiki!
 
-Pictures
 
 # Team
 
