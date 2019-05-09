@@ -47,7 +47,7 @@
 * IN-class meeting
 * In-person Meetings
 
-# Tools
+# Tools & Technology
 * C++
 * Java Script
 * CSS
@@ -57,5 +57,6 @@
 * Software Installer with NSIS
 * AJAX
 * GitHub
+* XML
 
 
