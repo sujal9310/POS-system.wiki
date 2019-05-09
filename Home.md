@@ -3,7 +3,7 @@
 
 # Team
 
-* Ajinkye: ad39638n@pace.edu, Team Leader, Coder
+* Ajinkya: ad39638n@pace.edu, Team Leader, Coder
 * Sandesh: sc31285n@pace.edu, Scrum Master
 * Vijay: vp50395p@pace.edu, Presenter, Spokesperson
 * Sujal: sp41024n@pace.edu, Quality analyst
@@ -17,7 +17,7 @@
 
 * The point of sale system we will be working on is for stores that sell dry fruits, chocolates, cookies, chips, baked products, etc. The price of most of the items will depend on the weight of the item. We are going to develop the software using C++, JavaScript, CSS, HTML, PHP, and QML. Finally, we will be creating the installer for the software using NSIS.
 
-# Idea Peoposal
+# Idea Proposal
 [Idea Proposal](https://docs.google.com/document/d/1ha83bSv60Jt7ubSKeOmzHp9yauhoO7mXklIufS0Uz1Q/edit?usp=sharing)
 
 # Code
