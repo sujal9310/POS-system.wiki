@@ -1,4 +1,4 @@
-1. Welcome to the POS-system wiki!
+###  Welcome to the POS-system wiki!
 
 # Team
 
