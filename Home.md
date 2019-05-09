@@ -45,8 +45,7 @@
 [Code](https://github.com/sujal9310/POS-system)
 
 # Process description 
-[Process Description](https://docs.google.com/document/d/1O7RuyYCOItqui-R7qRILBhjf9vzaQTn-DS4EP9-Hdw0/edit?usp=sharing)
-
+[Process description](https://docs.google.com/document/d/1De3O7vkEJerA_Jf52GZNuyuCfdkRWvmdGYFopG7Nyps/edit?usp=sharing)
 
 # Poster
 ![Poster](https://github.com/sujal9310/POS-system/blob/master/POS%20SYSTEM_page-0001.jpg)
