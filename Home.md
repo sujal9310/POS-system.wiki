@@ -49,5 +49,4 @@
 * AJAX
 * GitHub
 
-*
 
