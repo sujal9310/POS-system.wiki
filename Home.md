@@ -32,6 +32,7 @@
 
 # Architecture and & UI
 [Architecture](https://docs.google.com/document/d/12lt9XhC8JagQfXrbTpwSljikH616dg8nhHW4sHG10lc/edit?usp=sharing)
+[User Interface](https://docs.google.com/document/d/1yXnSZajydNx0IRCJVDhP7hh3qMP2IbpAU-eWkyHEOHQ/edit?usp=sharing)
 
 
 # Sprint 1/2/3/4
@@ -45,6 +46,7 @@
 
 # Process description 
 [Process Description](https://docs.google.com/document/d/1O7RuyYCOItqui-R7qRILBhjf9vzaQTn-DS4EP9-Hdw0/edit?usp=sharing)
+
 
 # Poster
 ![Poster](https://github.com/sujal9310/POS-system/blob/master/POS%20SYSTEM_page-0001.jpg)
