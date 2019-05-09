@@ -20,6 +20,9 @@
 # Idea Proposal
 [Idea Proposal](https://docs.google.com/document/d/1ha83bSv60Jt7ubSKeOmzHp9yauhoO7mXklIufS0Uz1Q/edit?usp=sharing)
 
+# Product Backlog
+[Product backlog](https://docs.google.com/spreadsheets/d/1OhHC4oC1SRES2E-QskdD1gZ8i6ny40gj2JN9O94-6CA/edit?usp=sharing)
+
 # Architecture
 [Architecture](https://docs.google.com/document/d/12lt9XhC8JagQfXrbTpwSljikH616dg8nhHW4sHG10lc/edit?usp=sharing)
 
