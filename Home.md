@@ -27,4 +27,4 @@
 [Code](https://github.com/sujal9310/POS-system)
 
 # Poster
-![Poster](POS SYSTEM_page-0001.jpg)
+![Poster](https://docs.google.com/document/d/131U-uhLduw9dDjkjy7RDA9NSVnf7W248wFViYXfvC1g/edit?usp=sharing)
