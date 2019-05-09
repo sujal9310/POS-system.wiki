@@ -31,3 +31,23 @@
 
 # Poster
 ![Poster](https://github.com/sujal9310/POS-system/blob/master/POS%20SYSTEM_page-0001.jpg)
+
+# Communication
+* Slack
+* Hangouts
+* IN-class meeting
+* In-person Meetings
+
+# Tools
+* C++
+* Java Script
+* CSS
+* HTML
+* PHP
+* QML
+* Software Installer with NSIS
+* AJAX
+* GitHub
+
+*
+
