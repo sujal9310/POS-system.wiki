@@ -20,5 +20,8 @@
 # Idea Proposal
 [Idea Proposal](https://docs.google.com/document/d/1ha83bSv60Jt7ubSKeOmzHp9yauhoO7mXklIufS0Uz1Q/edit?usp=sharing)
 
+# Architecture
+[Architecture](https://docs.google.com/document/d/12lt9XhC8JagQfXrbTpwSljikH616dg8nhHW4sHG10lc/edit?usp=sharing)
+
 # Code
 [Code](https://github.com/sujal9310/POS-system)
