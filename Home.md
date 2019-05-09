@@ -26,5 +26,8 @@
 # Code
 [Code](https://github.com/sujal9310/POS-system)
 
+# Process description
+[https://docs.google.com/document/d/1O7RuyYCOItqui-R7qRILBhjf9vzaQTn-DS4EP9-Hdw0/edit?usp=sharing](Reflection on the process used during the project)
+
 # Poster
 ![Poster](https://github.com/sujal9310/POS-system/blob/master/POS%20SYSTEM_page-0001.jpg)
