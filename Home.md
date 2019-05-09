@@ -4,7 +4,7 @@ Pictures
 
 # Team
 
-* Ajinlye: ad39638n@pace.edu, Team Leader, Coder
+* Ajinkye: ad39638n@pace.edu, Team Leader, Coder
 * Sandesh: sc31285n@pace.edu, Scrum Master
 * Vijay: vp50395p@pace.edu, Presenter, Spokesperson
 * Sujal: sp41024n@pace.edu, Quality analyst
