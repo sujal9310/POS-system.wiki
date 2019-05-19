@@ -1,4 +1,4 @@
-###  Welcome to the POS-system wiki!
+###  Welcome to the Hermes-system wiki!
 
 # Team
 
