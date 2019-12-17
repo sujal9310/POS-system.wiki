@@ -3,18 +3,18 @@
 # Team
 
 ![](https://github.com/sujal9310/POS-system/blob/master/download%20copy.png)
-* Sandesh: sc31285n@pace.edu, Scrum Master
+* Sandesh Chinchole: sc31285n@pace.edu, Scrum Master
 
 ![](https://github.com/sujal9310/POS-system/blob/master/profilepic.jpeg)
-* Ajinkya: ad39638n@pace.edu, Team Leader, Coder
+* Ajinkya Datalkar: ad39638n@pace.edu, Team Leader, Coder
 
 ![](https://github.com/sujal9310/POS-system/blob/master/IMG_0684.JPG)
-* Siddhant: sa26019n@pace.edu, Recordkeeper
+* Siddhant Shinde: sa26019n@pace.edu, Recordkeeper
 
 ![](https://github.com/sujal9310/POS-system/blob/master/IMG_5376.jpeg)
-* Sujal: sp41024n@pace.edu, Quality analyst
+* Sujal Patel: sp41024n@pace.edu, Quality analyst
 
-* Vijay: vp50395p@pace.edu, Presenter, Spokesperson
+* Vijay Pawar: vp50395p@pace.edu, Presenter, Spokesperson
 
 # Hermes System Description
 
