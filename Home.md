@@ -3,7 +3,7 @@
 # Team
 
 * Ajinkya: ad39638n@pace.edu, Team Leader, Coder
-![](https://github.com/sujal9310/POS-system/blob/master/profilepic.jpeg)
+![](https://github.com/sujal9310/POS-system/blob/master/profilepic.jpeg=100*100)
 * Sandesh: sc31285n@pace.edu, Scrum Master
 * Vijay: vp50395p@pace.edu, Presenter, Spokesperson
 * Sujal: sp41024n@pace.edu, Quality analyst
