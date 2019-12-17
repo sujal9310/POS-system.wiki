@@ -14,7 +14,7 @@
 ![](https://github.com/sujal9310/POS-system/blob/master/IMG_5376.jpeg)
 * Sujal Patel: sp41024n@pace.edu, Quality analyst
 
-![](https://github.com/sujal9310/POS-system/blob/master/Image.jpeg)
+![](https://github.com/sujal9310/POS-system/blob/master/Image.jpeg=250*250)
 * Vijay Pawar: vp50395p@pace.edu, Presenter, Spokesperson
 
 # Hermes System Description
