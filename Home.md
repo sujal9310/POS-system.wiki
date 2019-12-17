@@ -16,6 +16,7 @@
 
 * Vijay Pawar: vp50395p@pace.edu, Presenter, Spokesperson
 
+
 # Hermes System Description
 
 * The Point of Sale (POS) or Point of Purchase (POP) is the time and place where a retail transaction is completed. At the Point of Sale, the merchant calculates the amount owed by the customer, indicates that amount, may prepare an invoice for the customer (which may be a cash register printout), and indicates the options for the customer to make payment.
