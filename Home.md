@@ -6,13 +6,9 @@
 * Sandesh: sc31285n@pace.edu, Scrum Master
 * Vijay: vp50395p@pace.edu, Presenter, Spokesperson
 * Sujal: sp41024n@pace.edu, Quality analyst
-![](https://github.com/sujal9310/POS-system/blob/master/IMG_5376.jpeg)
-
-
-
-
 * Siddhant: sa26019n@pace.edu, Recordkeeper
 ![](https://github.com/sujal9310/POS-system/blob/master/IMG_0684.JPG)
+![](https://github.com/sujal9310/POS-system/blob/master/IMG_5376.jpeg)
 
 # Hermes System Description
 
