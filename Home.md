@@ -50,6 +50,8 @@
 
 # Code
 [Code](https://github.com/sujal9310/POS-system)
+# Code 2
+[https://github.com/sujal9310/POS-system/blob/master/poscode.zip](Code 2)
 
 # Process description 
 [Process description](https://docs.google.com/document/d/1De3O7vkEJerA_Jf52GZNuyuCfdkRWvmdGYFopG7Nyps/edit?usp=sharing)
