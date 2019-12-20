@@ -61,7 +61,7 @@
 [PowerPoint Presentation](https://docs.google.com/presentation/d/190H8cUtLiozfC3YYE0klqmkw0xW_IOmLGSvrA1b1m7E/edit?usp=sharing)
 
 # Poster
-![Poster](https://github.com/sujal9310/POS-system/blob/master/Black%20and%20White%20Business%20Trifold%20Brochure_page-0001.jpg)
+![Poster](https://github.com/sujal9310/POS-system/blob/master/Screen%20Shot%202019-12-19%20at%208.06.08%20PM.png)
 
 # Communication
 * Slack
