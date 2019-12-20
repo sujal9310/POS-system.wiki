@@ -54,7 +54,7 @@
 # Code 2
 [Code 2](https://github.com/sujal9310/POS-system/blob/master/poscode.zip)
 
-#Tech Paper
+# Tech Paper
 [Tecch Paper](https://github.com/sujal9310/POS-system/blob/master/Tech%20Paper.docx)
 
 # Process description 
