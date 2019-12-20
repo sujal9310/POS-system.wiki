@@ -65,7 +65,7 @@
 
 # PowerPoint1
 [PowerPoint Presentation1]
-(https://github.com/sujal9310/POS-system/blob/master/POS%20SYSTEM%20final.pptx)
+[https://github.com/sujal9310/POS-system/blob/master/POS%20SYSTEM%20final.pptx](PP1)
 
 # Poster
 ![Poster](https://github.com/sujal9310/POS-system/blob/master/Screen%20Shot%202019-12-19%20at%208.06.08%20PM.png)
