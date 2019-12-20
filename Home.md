@@ -63,14 +63,6 @@
 # PowerPoint
 [PowerPoint Presentation](https://docs.google.com/presentation/d/190H8cUtLiozfC3YYE0klqmkw0xW_IOmLGSvrA1b1m7E/edit?usp=sharing)
 
-# PowerPoint
-[PowerPoint Presentation]
-(https://docs.google.com/presentation/d/190H8cUtLiozfC3YYE0klqmkw0xW_IOmLGSvrA1b1m7E/edit?usp=sharing)
-
-
-
-# Poster
-![Poster](https://github.com/sujal9310/POS-system/blob/master/Screen%20Shot%202019-12-19%20at%208.06.08%20PM.png)
 
 # Communication
 * Slack
