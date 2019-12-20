@@ -62,6 +62,7 @@
 
 # PowerPoint
 [PowerPoint Presentation](https://docs.google.com/presentation/d/190H8cUtLiozfC3YYE0klqmkw0xW_IOmLGSvrA1b1m7E/edit?usp=sharing)
+
 # PowerPoint1
 [PowerPoint Presentation1]
 (https://github.com/sujal9310/POS-system/blob/master/POS%20SYSTEM%20final.pptx)
