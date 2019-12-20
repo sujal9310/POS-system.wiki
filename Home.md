@@ -63,8 +63,6 @@
 # PowerPoint
 [PowerPoint Presentation](https://docs.google.com/presentation/d/190H8cUtLiozfC3YYE0klqmkw0xW_IOmLGSvrA1b1m7E/edit?usp=sharing)
 
-# PowerPoint
-(https://docs.google.com/presentation/d/190H8cUtLiozfC3YYE0klqmkw0xW_IOmLGSvrA1b1m7E/edit?usp=sharing)
 
 # Communication
 * Slack
