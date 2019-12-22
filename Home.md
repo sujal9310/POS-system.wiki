@@ -49,6 +49,9 @@
 * [Sprint 3](https://docs.google.com/document/d/1qJFLldt9Da3PW46wOPucs92aW2HqGE2VtiIuYuj37r0/edit?usp=sharing)
 * [Sprint 4](https://docs.google.com/document/d/1Zw0h5-QcjimS9qr_s3BpoK3Lhk-CKTC1bv-qKNBqJOg/edit?usp=sharing)
 
+# User Manual
+[Code](https://github.com/sujal9310/POS-system)
+
 # Code
 [Code](https://github.com/sujal9310/POS-system)
 # Code 2
