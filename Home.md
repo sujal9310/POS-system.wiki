@@ -50,7 +50,7 @@
 * [Sprint 4](https://docs.google.com/document/d/1Zw0h5-QcjimS9qr_s3BpoK3Lhk-CKTC1bv-qKNBqJOg/edit?usp=sharing)
 
 # User Manual
-[User Manual](https://github.com/sujal9310/POS-system/blob/master/User%20Manual.docx)
+[User Manual](https://github.com/sujal9310/POS-system/blob/master/User%20Manual.pdf)
 
 # Code
 [Code](https://github.com/sujal9310/POS-system)
