@@ -52,7 +52,7 @@
 # User Manual
 [User Manual](https://github.com/sujal9310/POS-system/blob/master/User%20Manual.pdf)
 
-# Code
+# Source Code
 [Semester 1](https://github.com/SandeshChinchole/Hermes) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;[Semester 2](https://github.com/SandeshChinchole/Hermes-2.0)
 
 
