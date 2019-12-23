@@ -54,6 +54,7 @@
 
 # Code
 [Semester 1](https://github.com/sujal9310/POS-system)
+
 [Semester 2](https://github.com/SandeshChinchole/Hermes-2.0)
 
 # Tech Paper
