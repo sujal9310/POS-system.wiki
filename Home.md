@@ -53,9 +53,8 @@
 [User Manual](https://github.com/sujal9310/POS-system/blob/master/User%20Manual.pdf)
 
 # Code
-[Semester 1](https://github.com/SandeshChinchole/Hermes)
+[Semester 1](https://github.com/SandeshChinchole/Hermes)  [Semester 2](https://github.com/SandeshChinchole/Hermes-2.0)
 
-[Semester 2](https://github.com/SandeshChinchole/Hermes-2.0)
 
 # Tech Paper
 [Tech Paper](https://github.com/sujal9310/POS-system/blob/master/Tech%20Paper.docx)
