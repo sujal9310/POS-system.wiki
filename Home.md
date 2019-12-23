@@ -36,10 +36,10 @@
 
 | Semester 1 | Semester 2 |
 | ---------- | ---------- |
-| Feb 2019   | Sep 2019   |
-| Mar 2019   | Oct 2019   |
-| Apr 2019   | Nov 2019   |
-| May 2019   | Dec 2019   |
+| [Feb 2019](https://docs.google.com/document/d/1VkjkdF8B4Mbsu9N1GCThAIVXUXgPGTIiQ9TGkdEzYlY/edit?usp=sharing)   | Sep 2019   |
+| [Mar 2019](https://docs.google.com/document/d/1Wzespz2ljOwBlPt4_BbN0064DZzISFfMhGg3ATe30jc/edit?usp=sharing)   | Oct 2019   |
+| [Apr 2019](https://docs.google.com/document/d/1hNYtZ_6dEXeABhd2-LnH_6GQ91r1GpFOcURBi6qgoyw/edit?usp=sharing)   | Nov 2019   |
+| [May 2019](https://docs.google.com/document/d/1F9xCmWZSpM9byvUQmi5QGaxmpAvbZBLYUy75Z3iLW5E/edit?usp=sharing)   | Dec 2019   |
 
 
 # Product Backlog
