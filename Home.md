@@ -6,16 +6,16 @@
 * Sandesh Chinchole: sc31285n@pace.edu, Scrum Master
 
 ![](https://github.com/sujal9310/POS-system/blob/master/ajinkya.jpeg)
-* Ajinkya Datalkar: ad39638n@pace.edu, Coder
+* Ajinkya Datalkar: ad39638n@pace.edu, Developer
 
 ![](https://github.com/sujal9310/POS-system/blob/master/siddhant.jpeg)
-* Siddhant Shinde: sa26019n@pace.edu, Recordkeeper
+* Siddhant Shinde: sa26019n@pace.edu, Business Analyst
 
 ![](https://github.com/sujal9310/POS-system/blob/master/sujal.jpeg)
-* Sujal Patel: sp41024n@pace.edu, Quality analyst
+* Sujal Patel: sp41024n@pace.edu, Quality Analyst
 
 ![](https://github.com/sujal9310/POS-system/blob/master/vijay.png)
-* Vijay Pawar: vp50395p@pace.edu, Presenter
+* Vijay Pawar: vp50395p@pace.edu, Quality Analyst
 
 # Hermes System Description
 
