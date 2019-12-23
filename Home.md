@@ -52,8 +52,8 @@
 [User Manual](https://github.com/sujal9310/POS-system/blob/master/User%20Manual.pdf)
 
 # Source Code
-*[Semester 1](https://github.com/SandeshChinchole/Hermes)
-*[Semester 2](https://github.com/SandeshChinchole/Hermes-2.0)
+* [Semester 1](https://github.com/SandeshChinchole/Hermes)
+* [Semester 2](https://github.com/SandeshChinchole/Hermes-2.0)
 
 
 # Tech Paper
@@ -63,9 +63,9 @@
 [Process description](https://docs.google.com/document/d/1De3O7vkEJerA_Jf52GZNuyuCfdkRWvmdGYFopG7Nyps/edit?usp=sharing)
 
 # Presentation
-*[Semester 1](https://docs.google.com/presentation/d/190H8cUtLiozfC3YYE0klqmkw0xW_IOmLGSvrA1b1m7E/edit?usp=sharing)
+* [Semester 1](https://docs.google.com/presentation/d/190H8cUtLiozfC3YYE0klqmkw0xW_IOmLGSvrA1b1m7E/edit?usp=sharing)
 
-*[Semester 2](https://drive.google.com/file/d/1fjIQTHofQpRs9rD0WZ43HAuo9oSx4Yuf/view?usp=sharing)
+* [Semester 2](https://drive.google.com/file/d/1fjIQTHofQpRs9rD0WZ43HAuo9oSx4Yuf/view?usp=sharing)
 
 # Poster
 ![](https://github.com/sujal9310/POS-system/blob/master/Screen%20Shot%202019-12-19%20at%208.06.08%20PM.png)
