@@ -65,13 +65,18 @@
 
 # Presentation
 
-| Semester 1 | Semester 2 |
-| ---------- | ---------- |
-| [Presentation 1](https://drive.google.com/open?id=1mz4GBSR8crq0TBeHkoje5rujKyuuWSXe) | [Presentation 1](https://drive.google.com/open?id=1iC_BdAUdwdGtxdLta9njU7upV3s5rB5B) |
-| [Presentation 2](https://drive.google.com/open?id=1AAYUBOvyy8A2FIfg30-ZPh0N8PTP-Wnl) | [Presentation 2](https://drive.google.com/open?id=10deFqADn3QQZUw826IIkOYWgIB1w-Dt0) |
-| [Presentation 3](https://drive.google.com/open?id=1SZSQf0P4UezHvdIokx1q3DP_ti1hJPvD) | [Presentation 3](https://drive.google.com/open?id=1wu7fmaGwh_eFklti-qagOA64IKng2Uwg) |
-| [Presentation 4](https://drive.google.com/open?id=1SZSQf0P4UezHvdIokx1q3DP_ti1hJPvD) | [Presentation 4](https://drive.google.com/open?id=1fjIQTHofQpRs9rD0WZ43HAuo9oSx4Yuf) |
+| Semester 1 |
+| ---------- |
+| [Presentation 1](https://drive.google.com/open?id=1mz4GBSR8crq0TBeHkoje5rujKyuuWSXe) |
+| [Presentation 2](https://drive.google.com/open?id=1AAYUBOvyy8A2FIfg30-ZPh0N8PTP-Wnl) |
+| [Presentation 3](https://drive.google.com/open?id=1SZSQf0P4UezHvdIokx1q3DP_ti1hJPvD) |
 
+| Semester 2 |
+| ---------- |
+| [Presentation 1](https://drive.google.com/open?id=1iC_BdAUdwdGtxdLta9njU7upV3s5rB5B) |
+| [Presentation 2](https://drive.google.com/open?id=10deFqADn3QQZUw826IIkOYWgIB1w-Dt0) |
+| [Presentation 3](https://drive.google.com/open?id=1wu7fmaGwh_eFklti-qagOA64IKng2Uwg) |
+| [Presentation 4](https://drive.google.com/open?id=1fjIQTHofQpRs9rD0WZ43HAuo9oSx4Yuf) |
 
 # Poster
 ![](https://github.com/sujal9310/POS-system/blob/master/Screen%20Shot%202019-12-19%20at%208.06.08%20PM.png)
