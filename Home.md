@@ -19,11 +19,10 @@
 
 # Project Description
 
-* The Point of Sale (POS) or Point of Purchase (POP) is the time and place where a retail transaction is completed. At the Point of Sale, the merchant calculates the amount owed by the customer, indicates that amount, may prepare an invoice for the customer (which may be a cash register printout), and indicates the options for the customer to make payment.
-
-* It is also the point at which a customer makes a payment to the merchant in exchange for goods or after provision of a service. After receiving the payment, the merchant may issue a receipt for the transaction, which is usually printed but is increasingly being dispensed with or sent electronically.
-
-* The point of sale system we will be working on is for stores that sell dry fruits, chocolates, cookies, chips, baked products, etc. The price of most of the items will depend on the weight of the item. We are going to develop the software using C++, JavaScript, CSS, HTML, PHP, and QML. Finally, we will be creating the installer for the software using NSIS.
+Managing a retail store efficiently in this day and age has become quite cumbersome. The store manager has to juggle numerous issues and come up with solutions to tackle these issues.
+The Hermes system uses a multi platform desktop application, an Android application along with a database server, internet connection and a router to help manage the store remotely.
+Identifying store items with a barcode scanner, completing retail transactions and generating bills are the three main tasks performed by the system. The system can be configured to either run as a centralized system or as a distributed system.
+The Hermes system also managed to demonstrate the important characteristics of high efficiency, platform independence and being user- friendly.
 
 # Idea Proposal
 [Idea Proposal](https://docs.google.com/document/d/1ha83bSv60Jt7ubSKeOmzHp9yauhoO7mXklIufS0Uz1Q/edit?usp=sharing)
