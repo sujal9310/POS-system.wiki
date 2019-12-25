@@ -19,9 +19,13 @@
 
 # Project Description
 
-Managing a retail store efficiently in this day and age has become quite cumbersome. The store manager has to juggle numerous issues and come up with solutions to tackle these issues. The Hermes system uses a multi platform desktop application, an Android application along with a database server, internet connection and a router to help manage the store remotely.
+Managing a retail store efficiently in this day and age has become quite cumbersome. The store manager has to juggle numerous issues and come up with solutions to tackle these issues. 
 
-Identifying store items with a barcode scanner, completing retail transactions and generating bills are the three main tasks performed by the system. The system can be configured to either run as a centralized system or as a distributed system. The Hermes system also managed to demonstrate the important characteristics of high efficiency, platform independence and being user- friendly.
+The Hermes system uses a multi platform desktop application, an Android application along with a database server, internet connection and a router to help manage the store remotely.
+
+Identifying store items with a barcode scanner, completing retail transactions and generating bills are the three main tasks performed by the system. The system can be configured to either run as a centralized system or as a distributed system. 
+
+The Hermes system also managed to demonstrate the important characteristics of high efficiency, platform independence and being user- friendly.
 
 # Idea Proposal
 [Idea Proposal](https://docs.google.com/document/d/1ha83bSv60Jt7ubSKeOmzHp9yauhoO7mXklIufS0Uz1Q/edit?usp=sharing)
