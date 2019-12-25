@@ -84,6 +84,10 @@ The Hermes system also managed to demonstrate the important characteristics of h
 | [Presentation 3](https://drive.google.com/open?id=1GtO6tw7K_-z5F8X5Cs9BgRu1hLA3fA4XfXRdeHGKkBA) |
 | [Presentation 4 (Final Report)](https://drive.google.com/open?id=12T4-TzK1OjIS-NrEiOiL151rQiBGXPxtBY7wrgWojQc) |
 
+# Demo Video
+* [Semester 1](https://drive.google.com/open?id=1ANGCYEUChq73F0yFykq63hRtY1AzjOcc)
+* [Semester 2](https://drive.google.com/open?id=1GyhdRVmB--j_TY_vlj99DPLCHcQLy0cP)
+
 # Poster
 ![](https://github.com/sujal9310/POS-system/blob/master/Screen%20Shot%202019-12-19%20at%208.06.08%20PM.png)
 
