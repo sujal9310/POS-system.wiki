@@ -31,12 +31,12 @@ The Hermes system also managed to demonstrate the important characteristics of h
 [Idea Proposal](https://docs.google.com/document/d/1ha83bSv60Jt7ubSKeOmzHp9yauhoO7mXklIufS0Uz1Q/edit?usp=sharing)
 
 # Calendar
-|             |
-| ----------- |
-| [Feb 2019](https://docs.google.com/document/d/1VkjkdF8B4Mbsu9N1GCThAIVXUXgPGTIiQ9TGkdEzYlY/edit?usp=sharing) |
-| [Mar 2019](https://docs.google.com/document/d/1Wzespz2ljOwBlPt4_BbN0064DZzISFfMhGg3ATe30jc/edit?usp=sharing) |
-| [Apr 2019](https://docs.google.com/document/d/1hNYtZ_6dEXeABhd2-LnH_6GQ91r1GpFOcURBi6qgoyw/edit?usp=sharing) |
-| [May 2019](https://docs.google.com/document/d/1F9xCmWZSpM9byvUQmi5QGaxmpAvbZBLYUy75Z3iLW5E/edit?usp=sharing) |
+| Semester 1 | Semester 2 |
+| ----------- | --------- |
+| [Feb 2019](https://docs.google.com/document/d/1VkjkdF8B4Mbsu9N1GCThAIVXUXgPGTIiQ9TGkdEzYlY/edit?usp=sharing) | [Sept 2019](link) |
+| [Mar 2019](https://docs.google.com/document/d/1Wzespz2ljOwBlPt4_BbN0064DZzISFfMhGg3ATe30jc/edit?usp=sharing) | [Oct 2019](link) |
+| [Apr 2019](https://docs.google.com/document/d/1hNYtZ_6dEXeABhd2-LnH_6GQ91r1GpFOcURBi6qgoyw/edit?usp=sharing) | [Nov 2019](link) |
+| [May 2019](https://docs.google.com/document/d/1F9xCmWZSpM9byvUQmi5QGaxmpAvbZBLYUy75Z3iLW5E/edit?usp=sharing) | [Dec 2019](link) |
 
 # Product Backlog
 [Product backlog](https://docs.google.com/spreadsheets/d/1OhHC4oC1SRES2E-QskdD1gZ8i6ny40gj2JN9O94-6CA/edit?usp=sharing)
@@ -47,12 +47,12 @@ The Hermes system also managed to demonstrate the important characteristics of h
 
 
 # Sprints
-|             |
-| ----------- |
-| [Sprint 1](https://docs.google.com/document/d/13yo6W_7JlfZ7Xi_VLzuAC5p5oMVGrILHgW4IT-rfcE0/edit?usp=sharing) |
-| [Sprint 2](https://docs.google.com/document/d/132VSvE-1votfZcPDsmGSUjmEYwHG5LysWUtaM5Jpzzw/edit?usp=sharing) |
-| [Sprint 3](https://docs.google.com/document/d/1qJFLldt9Da3PW46wOPucs92aW2HqGE2VtiIuYuj37r0/edit?usp=sharing) |
-| [Sprint 4](https://docs.google.com/document/d/1Zw0h5-QcjimS9qr_s3BpoK3Lhk-CKTC1bv-qKNBqJOg/edit?usp=sharing) |
+| Semester 1 | Semester 2 |
+| ----------- | --------- |
+| [Sprint 1](https://docs.google.com/document/d/13yo6W_7JlfZ7Xi_VLzuAC5p5oMVGrILHgW4IT-rfcE0/edit?usp=sharing) | [Sprint 1](link) |
+| [Sprint 2](https://docs.google.com/document/d/132VSvE-1votfZcPDsmGSUjmEYwHG5LysWUtaM5Jpzzw/edit?usp=sharing) | [Sprint 2](link) |
+| [Sprint 3](https://docs.google.com/document/d/1qJFLldt9Da3PW46wOPucs92aW2HqGE2VtiIuYuj37r0/edit?usp=sharing) | [Sprint 3](link) |
+| [Sprint 4](https://docs.google.com/document/d/1Zw0h5-QcjimS9qr_s3BpoK3Lhk-CKTC1bv-qKNBqJOg/edit?usp=sharing) | [Sprint 4](link) |
 
 # User Manual
 [User Manual](https://github.com/sujal9310/POS-system/blob/master/User%20Manual.pdf)
