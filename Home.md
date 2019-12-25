@@ -27,9 +27,6 @@ Identifying store items with a barcode scanner, completing retail transactions a
 
 The Hermes system also managed to demonstrate the important characteristics of high efficiency, platform independence and being user- friendly.
 
-# Idea Proposal
-[Idea Proposal](https://docs.google.com/document/d/1ha83bSv60Jt7ubSKeOmzHp9yauhoO7mXklIufS0Uz1Q/edit?usp=sharing)
-
 # Calendar
 | Semester 1 | Semester 2 |
 | ----------- | --------- |
