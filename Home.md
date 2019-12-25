@@ -64,9 +64,13 @@
 [Process description](https://docs.google.com/document/d/1De3O7vkEJerA_Jf52GZNuyuCfdkRWvmdGYFopG7Nyps/edit?usp=sharing)
 
 # Presentation
-* [Semester 1](https://docs.google.com/presentation/d/190H8cUtLiozfC3YYE0klqmkw0xW_IOmLGSvrA1b1m7E/edit?usp=sharing)
 
-* [Semester 2](https://drive.google.com/file/d/1fjIQTHofQpRs9rD0WZ43HAuo9oSx4Yuf/view?usp=sharing)
+| Semester 1 | Semester 2 |
+| ---------- | ---------- |
+| [Presentation 1](https://drive.google.com/open?id=1mz4GBSR8crq0TBeHkoje5rujKyuuWSXe)   | Sep 2019   |
+| [Presentation 2](https://drive.google.com/open?id=1AAYUBOvyy8A2FIfg30-ZPh0N8PTP-Wnl)   | Oct 2019   |
+| [Presentation 3](https://drive.google.com/open?id=1SZSQf0P4UezHvdIokx1q3DP_ti1hJPvD)   | Nov 2019   |
+
 
 # Poster
 ![](https://github.com/sujal9310/POS-system/blob/master/Screen%20Shot%202019-12-19%20at%208.06.08%20PM.png)
