@@ -73,16 +73,16 @@ The Hermes system also managed to demonstrate the important characteristics of h
 
 | Semester 1 |
 | ---------- |
-| [Presentation 1](https://drive.google.com/open?id=1mz4GBSR8crq0TBeHkoje5rujKyuuWSXe) |
-| [Presentation 2](https://drive.google.com/open?id=1AAYUBOvyy8A2FIfg30-ZPh0N8PTP-Wnl) |
-| [Presentation 3](https://drive.google.com/open?id=1SZSQf0P4UezHvdIokx1q3DP_ti1hJPvD) |
+| [Presentation 1](https://drive.google.com/open?id=1fq11eUzgrNIY9iN0YHwfTDgbRep81yByKwcGgmoj4jw) |
+| [Presentation 2](https://drive.google.com/open?id=1CVb45NkNMpjujg35_47168gImKAy4AEROBX2z7hIzd8) |
+| [Presentation 3](https://drive.google.com/open?id=1-ct6EMhRTl7U847Kp9C4XfAnslezpGBUEGs5S9Ypun4) |
 
 | Semester 2 |
 | ---------- |
-| [Presentation 1](https://drive.google.com/open?id=1iC_BdAUdwdGtxdLta9njU7upV3s5rB5B) |
-| [Presentation 2](https://drive.google.com/open?id=10deFqADn3QQZUw826IIkOYWgIB1w-Dt0) |
-| [Presentation 3](https://drive.google.com/open?id=1wu7fmaGwh_eFklti-qagOA64IKng2Uwg) |
-| [Presentation 4 (Final Report)](https://drive.google.com/open?id=1fjIQTHofQpRs9rD0WZ43HAuo9oSx4Yuf) |
+| [Presentation 1](https://drive.google.com/open?id=1DYOLtlJsLiggKZaPC2V0NBAlxgZD7jFU3vIIg-f453c) |
+| [Presentation 2](https://drive.google.com/open?id=1GLJr1Bz6pzdcjbTm4pWrVpemHb6vez-ud_reHsdAxLw) |
+| [Presentation 3](https://drive.google.com/open?id=1GtO6tw7K_-z5F8X5Cs9BgRu1hLA3fA4XfXRdeHGKkBA) |
+| [Presentation 4 (Final Report)](https://drive.google.com/open?id=12T4-TzK1OjIS-NrEiOiL151rQiBGXPxtBY7wrgWojQc) |
 
 # Poster
 ![](https://github.com/sujal9310/POS-system/blob/master/Screen%20Shot%202019-12-19%20at%208.06.08%20PM.png)
