@@ -2,19 +2,19 @@
 
 # Team
 
-![](https://github.com/sujal9310/POS-system/blob/master/sandesh.png)
+![](https://drive.google.com/open?id=1Ne4VZBTZbwikKL2Cf03lNDA2yC5RgjC-)
 * Sandesh Chinchole: sc31285n@pace.edu, Scrum Master
 
-![](https://github.com/sujal9310/POS-system/blob/master/ajinkya.jpeg)
+![](https://drive.google.com/open?id=1Ohw7Zpn_LSPpV5uq8tBhPZB1xtfE3h2e)
 * Ajinkya Datalkar: ad39638n@pace.edu, Developer
 
-![](https://github.com/sujal9310/POS-system/blob/master/siddhant.jpeg)
+![](https://drive.google.com/open?id=1IbhvSEnRfTCgEUABaWa8VmBx3IHJCyQ1)
 * Siddhant Shinde: sa26019n@pace.edu, Business Analyst
 
-![](https://github.com/sujal9310/POS-system/blob/master/sujal.jpeg)
+![](https://drive.google.com/open?id=17pERvduAKIXBh6EfWSAa71GpO8qhIqzp)
 * Sujal Patel: sp41024n@pace.edu, Developer
 
-![](https://github.com/sujal9310/POS-system/blob/master/vijay.png)
+![](https://drive.google.com/open?id=1KIpHMxGDpneyujdsglR_VE1DvSW-wFTj)
 * Vijay Pawar: vp50395p@pace.edu, Quality Analyst
 
 # Project Description
