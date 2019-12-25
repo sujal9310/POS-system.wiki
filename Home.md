@@ -12,7 +12,7 @@
 * Siddhant Shinde: sa26019n@pace.edu, Business Analyst
 
 ![](https://github.com/sujal9310/POS-system/blob/master/sujal.jpeg)
-* Sujal Patel: sp41024n@pace.edu, Quality Analyst
+* Sujal Patel: sp41024n@pace.edu, Developer
 
 ![](https://github.com/sujal9310/POS-system/blob/master/vijay.png)
 * Vijay Pawar: vp50395p@pace.edu, Quality Analyst
