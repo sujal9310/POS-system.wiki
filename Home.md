@@ -63,9 +63,6 @@ The Hermes system also managed to demonstrate the important characteristics of h
 # Tech Paper
 [Tech Paper](https://github.com/sujal9310/POS-system/blob/master/Tech%20Paper.docx)
 
-# Process Description 
-[Process description](https://docs.google.com/document/d/1De3O7vkEJerA_Jf52GZNuyuCfdkRWvmdGYFopG7Nyps/edit?usp=sharing)
-
 # Presentation
 
 | Semester 1 |
@@ -81,6 +78,11 @@ The Hermes system also managed to demonstrate the important characteristics of h
 | [Presentation 3](https://drive.google.com/open?id=1GtO6tw7K_-z5F8X5Cs9BgRu1hLA3fA4XfXRdeHGKkBA) |
 | [Presentation 4 (Final Report)](https://drive.google.com/open?id=12T4-TzK1OjIS-NrEiOiL151rQiBGXPxtBY7wrgWojQc) |
 
+# Presentation Video
+* [Presentation 1](https://drive.google.com/open?id=1MdK9060nkZUTceQ1ZsRjQfyA5xrusUIq)
+* [Presentation 2](https://drive.google.com/open?id=1TRuzLnYLLJqntErPhSlo36c60evrKLSc)
+* [Presentation 3](https://drive.google.com/open?id=1dYSYeg9vOi0gLsP45N4nqjK_qbzIsVUT)
+* [Presentation 4](https://drive.google.com/open?id=1qr-6oJTOVUEkTLpCo8-9gl3-CH0uabXp)
 
 # Demo Video
 * [Semester 1](https://drive.google.com/open?id=1ANGCYEUChq73F0yFykq63hRtY1AzjOcc)
