@@ -37,7 +37,7 @@
 # Product Backlog
 [Product backlog](https://docs.google.com/spreadsheets/d/1OhHC4oC1SRES2E-QskdD1gZ8i6ny40gj2JN9O94-6CA/edit?usp=sharing)
 
-# Architecture and & UI
+# Architecture and User Interface
 * [Architecture](https://docs.google.com/document/d/12lt9XhC8JagQfXrbTpwSljikH616dg8nhHW4sHG10lc/edit?usp=sharing)
 * [User Interface](https://docs.google.com/document/d/1yXnSZajydNx0IRCJVDhP7hh3qMP2IbpAU-eWkyHEOHQ/edit?usp=sharing)
 
@@ -60,7 +60,7 @@
 # Tech Paper
 [Tech Paper](https://github.com/sujal9310/POS-system/blob/master/Tech%20Paper.docx)
 
-# Process description 
+# Process Description 
 [Process description](https://docs.google.com/document/d/1De3O7vkEJerA_Jf52GZNuyuCfdkRWvmdGYFopG7Nyps/edit?usp=sharing)
 
 # Presentation
@@ -82,7 +82,7 @@
 * IN-class meeting
 * In-person Meetings
 
-# Tools & Technology
+# Tools and Technology
 * C++
 * Java Script
 * CSS
